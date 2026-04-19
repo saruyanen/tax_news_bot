@@ -1,0 +1,4 @@
+flask
+feedparser
+requests
+google-api-python-client
